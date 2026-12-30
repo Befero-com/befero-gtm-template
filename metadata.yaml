@@ -1,6 +1,8 @@
 homepage: "https://befero.com/"
 documentation: "https://github.com/Befero-com/befero-gtm-template#install"
 versions:
+  - sha: 9e70dbe8d8948a2e0bff03f7c6380dd5a5989099
+    changeNotes: Include the Gallery Terms of Service section from the GTM export.
   - sha: aaf6e3d448539751f32a4283fa2f490ec7cce780
     changeNotes: Add the Befero icon and clarify CMP and Google Consent Mode v2 setup.
   - sha: 3d558519a481ff6ff004f00388108be718b07aa2
