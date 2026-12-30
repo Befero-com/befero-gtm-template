@@ -1,0 +1,5 @@
+homepage: "https://befero.com/"
+documentation: "https://github.com/markoss20/befero-gtm-template#install"
+versions:
+  - sha: 3d558519a481ff6ff004f00388108be718b07aa2
+    changeNotes: Initial Befero Cookie Banner template.
