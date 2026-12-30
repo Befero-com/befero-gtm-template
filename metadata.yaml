@@ -1,5 +1,7 @@
 homepage: "https://befero.com/"
 documentation: "https://github.com/markoss20/befero-gtm-template#install"
 versions:
+  - sha: aaf6e3d448539751f32a4283fa2f490ec7cce780
+    changeNotes: Add the Befero icon and clarify CMP and Google Consent Mode v2 setup.
   - sha: 3d558519a481ff6ff004f00388108be718b07aa2
     changeNotes: Initial Befero Cookie Banner template.
